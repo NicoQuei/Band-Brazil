@@ -12,6 +12,15 @@ Jogo de ritmo no estilo Guitar Hero sobre a música brasileira, feito em Unity 6
 
 Todas as versões ficam na página de [Releases](https://github.com/NicoQuei/Rock-no-Brazil/releases).
 
+### 🎸 Jogar com a guitarra do Wii
+Para usar a guitarra de Guitar Hero do Wii no PC, é preciso o **WiitarThing**, que faz a guitarra ser reconhecida como um controle de Xbox 360:
+
+**[Baixar o WiitarThing](https://github.com/TheNathannator/WiitarThing/releases)**
+
+1. Baixe e instale também o [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases), que é obrigatório para o WiitarThing funcionar.
+2. Abra o WiitarThing como administrador e conecte o Wiimote (com a guitarra encaixada) por Bluetooth.
+3. Com a guitarra conectada, abra o Rock in Brazil.
+
 ## Equipe
 - **Enrico** – Líder do projeto
 - **Diogo** – Co-líder
