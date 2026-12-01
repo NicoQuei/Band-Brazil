@@ -4,7 +4,7 @@ Jogo de ritmo no estilo Guitar Hero sobre a música brasileira, feito em Unity 6
 
 ## ⬇️ Baixar o jogo (Windows)
 
-**[Clique aqui para baixar o Rock in Brazil (.zip)](https://github.com/NicoQuei/Rock-no-Brazil/releases/latest/download/Rock-in-Brazil-Windows.zip)**
+**[Clique aqui para baixar o Rock in Brazil (.zip)](https://github.com/NicoQuei/Band-Brazil/releases/tag/1.0)**
 
 1. Baixe o `.zip` e extraia em qualquer pasta.
 2. Abra a pasta `Rock in Brazil` e execute **`Rock in Brazil.exe`**.
