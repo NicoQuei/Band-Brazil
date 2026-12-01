@@ -1,16 +1,16 @@
-# Rock in Brazil
+# Band Brazil
 
 Jogo de ritmo no estilo Guitar Hero sobre a música brasileira, feito em Unity 6 para o trabalho em grupo da UNIFOR.
 
 ## ⬇️ Baixar o jogo (Windows)
 
-**[Clique aqui para baixar o Rock in Brazil (.zip)](https://github.com/NicoQuei/Band-Brazil/releases/tag/1.0)**
+**[Clique aqui para baixar o Band Brazil (.zip)](https://github.com/NicoQuei/Band-Brazil/releases/latest/download/Band-Brazil-Windows.zip)**
 
 1. Baixe o `.zip` e extraia em qualquer pasta.
-2. Abra a pasta `Rock in Brazil` e execute **`Rock in Brazil.exe`**.
+2. Abra a pasta `Band Brazil` e execute **`Rock in Brazil.exe`**.
 3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 
-Todas as versões ficam na página de [Releases](https://github.com/NicoQuei/Rock-no-Brazil/releases).
+Todas as versões ficam na página de [Releases](https://github.com/NicoQuei/Band-Brazil/releases).
 
 ### 🎸 Jogar com a guitarra do Wii
 Para usar a guitarra de Guitar Hero do Wii no PC, é preciso o **WiitarThing**, que faz a guitarra ser reconhecida como um controle de Xbox 360:
@@ -19,7 +19,7 @@ Para usar a guitarra de Guitar Hero do Wii no PC, é preciso o **WiitarThing**, 
 
 1. Baixe e instale também o [ViGEmBus](https://github.com/nefarius/ViGEmBus/releases), que é obrigatório para o WiitarThing funcionar.
 2. Abra o WiitarThing como administrador e conecte o Wiimote (com a guitarra encaixada) por Bluetooth.
-3. Com a guitarra conectada, abra o Rock in Brazil.
+3. Com a guitarra conectada, abra o Band Brazil.
 
 ## Equipe
 - **Enrico** – Líder do projeto
