@@ -2,6 +2,16 @@
 
 Jogo de ritmo no estilo Guitar Hero sobre a música brasileira, feito em Unity 6 para o trabalho em grupo da UNIFOR.
 
+## ⬇️ Baixar o jogo (Windows)
+
+**[Clique aqui para baixar o Rock in Brazil (.zip)](https://github.com/NicoQuei/Rock-no-Brazil/releases/latest/download/Rock-in-Brazil-Windows.zip)**
+
+1. Baixe o `.zip` e extraia em qualquer pasta.
+2. Abra a pasta `Rock in Brazil` e execute **`Rock in Brazil.exe`**.
+3. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
+
+Todas as versões ficam na página de [Releases](https://github.com/NicoQuei/Rock-no-Brazil/releases).
+
 ## Equipe
 - **Enrico** – Líder do projeto
 - **Diogo** – Co-líder
@@ -16,7 +26,7 @@ Jogo de ritmo no estilo Guitar Hero sobre a música brasileira, feito em Unity 6
 - **Charts no formato `.chart`** (Clone Hero), com 4 dificuldades, Poder Estelar, notas longas e partes da música.
 - **Configurações:** menu de pausa, troca de teclas, sincronia de áudio e suporte a guitarra/controle.
 
-## Como rodar
+## Como rodar a partir do código-fonte
 1. Crie um projeto novo no Unity 6 (template 3D ou Universal 3D).
 2. Copie a pasta `Assets` deste repositório para dentro do projeto.
 3. Na cena, crie um objeto vazio (`GameObject > Create Empty`) e adicione o script `RhythmGame`.
