@@ -1,0 +1,29 @@
+﻿# Uma música por linha:  NomeDaPasta;segundo da prévia;região
+# Regiões: norte, nordeste, centro_oeste, sudeste, sul
+# Use "livre" para músicas que não são de nenhuma região (de fora do Brasil):
+# elas não aparecem no mapa, só no Modo Livre.
+# Se tiver mais de uma música na mesma região, a primeira é a principal e as outras viram opção.
+Brasil;57;sudeste
+Brasileirinho;24;sudeste
+EsperaEuChegar;62;sudeste
+SequenciaFeiticeira;30.1;sudeste
+QuePaisEEsse;67.7;centro_oeste
+TetoDeVidro;32.5;nordeste
+AsaBranca;31;nordeste
+OsMelhores;14.8;nordeste
+Matue04AM;39.3;nordeste
+Temporal;60.5;norte
+Evidencias;97.5;sul
+MyImmortal;53.3;livre
+TheKill;35.5;livre
+Faint;52.8;livre
+InkyaImpulse;50;livre
+RUMine;23.4;livre
+EmptinessMachine;102.9;livre
+PointsOfAuthority;52.1;livre
+GoingUnder;41;livre
+Tourniquet;129;livre
+EverybodysFool;47.7;livre
+AfterLife;136.8;livre
+GivenUp;92;livre
+DontStay;47;livre
